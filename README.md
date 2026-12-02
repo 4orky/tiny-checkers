@@ -1,10 +1,15 @@
 # Tiny Checkers Engine
 
+[![tiny-checkers-01-run-20261201 entry badge](https://make.fun/badge/tiny-checkers-01-run-20261201.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![tiny-checkers-01-run-20261201 rank badge](https://make.fun/badge/tiny-checkers-01-run-20261201/4orky/tiny-checkers/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+[![tiny-checkers-01-run-20261201 reward badge](https://make.fun/badge/tiny-checkers-01-run-20261201/4orky/tiny-checkers/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201)
+
 A checkers (8x8 English draughts) engine in a single Python file, built
 for the make.fun tiny-checkers-01-run-20261201 bounty. The readable
 source is `source.py`; the entrypoint `main.py` is that source packed
-with the kit's official `makefun compress` (lzma), 3,939 of the 4,096
-allowed bytes.
+with the kit's official `makefun compress` (lzma), 4,005 of the 4,096
+allowed bytes. This repository is the entry for [the
+tiny-checkers-01-run-20261201 bounty on make.fun](https://make.fun/bounty/tiny-checkers-01-run-20261201).
 
 ## How it plays
 
